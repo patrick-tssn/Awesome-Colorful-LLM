@@ -229,6 +229,10 @@ Related Collections
 ### 📝 AI for Scientific Research
 
 - [CAJAL](https://github.com/Agnuxo1/CAJAL) ![GitHub last commit](https://img.shields.io/github/last-commit/Agnuxo1/CAJAL?style=flat)![GitHub stars](https://img.shields.io/github/stars/Agnuxo1/CAJAL.svg?style=social&label=Star), A fine-tuned open-source LLM (Qwen3.6 base) specialized for generating publication-ready scientific papers. Runs 100% locally with 4B–9B parameters, ranked #3 on scientific paper benchmarks, surpassing most SOTA cloud models including Claude Sonnet 4.6 competitors.
+- [Agon](https://github.com/AutoResearch-Factory/Agon) ![GitHub last commit](https://img.shields.io/github/last-commit/AutoResearch-Factory/Agon?style=flat)![GitHub stars](https://img.shields.io/github/stars/AutoResearch-Factory/Agon.svg?style=social&label=Star), An autonomous research system that treats prompt engineering as an engineering discipline. It uses 18 roles with 230.6 KiB of prompts in total, runs in more than 10 research fields without code changes, and its longest run went 30 days without human input.
+  - [paper](https://arxiv.org/abs/2606.24177)
+- [AutoSR](https://github.com/AutoResearch-Factory/AutoSR) ![GitHub last commit](https://img.shields.io/github/last-commit/AutoResearch-Factory/AutoSR?style=flat)![GitHub stars](https://img.shields.io/github/stars/AutoResearch-Factory/AutoSR.svg?style=social&label=Star), Automatic symbolic regression that searches over research states: candidate equations with their motivation, probes, failed attempts and independent reviews. It exactly recovers three cp3-bench equations that 12 published symbolic regression systems did not solve.
+  - [paper](https://arxiv.org/abs/2608.16876)
 
 ## 🌏 Ominous
 
