@@ -233,6 +233,10 @@ Related Collections
   - [paper](https://arxiv.org/abs/2606.24177)
 - [AutoSR](https://github.com/AutoResearch-Factory/AutoSR) ![GitHub last commit](https://img.shields.io/github/last-commit/AutoResearch-Factory/AutoSR?style=flat)![GitHub stars](https://img.shields.io/github/stars/AutoResearch-Factory/AutoSR.svg?style=social&label=Star), Automatic symbolic regression that searches over research states: candidate equations with their motivation, probes, failed attempts and independent reviews. It exactly recovers three cp3-bench equations that 12 published symbolic regression systems did not solve.
   - [paper](https://arxiv.org/abs/2608.16876)
+- [AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) ![GitHub last commit](https://img.shields.io/github/last-commit/AutoResearch-Factory/AgonAlpha?style=flat)![GitHub stars](https://img.shields.io/github/stars/AutoResearch-Factory/AgonAlpha.svg?style=social&label=Star), The first alpha-mining system that combines verified artifact search, an adversarial reviewer that re-runs and can veto each candidate, and parallel budget allocation. On WorldQuant BRAIN, 17 of its 60 submissions got the SPECTACULAR grade.
+  - [paper](https://arxiv.org/abs/2608.11250)
+- [SciΠvot](https://github.com/AutoResearch-Factory/SciPIvot) ![GitHub last commit](https://img.shields.io/github/last-commit/AutoResearch-Factory/SciPIvot?style=flat)![GitHub stars](https://img.shields.io/github/stars/AutoResearch-Factory/SciPIvot.svg?style=social&label=Star), A benchmark of 248 research-judgment cases from senior researchers' corrections to LLM agents in 26 real frontier projects. 4 of 5 frontier models score below chance. The best model gets 63.5%, and new researchers get 73.4%.
+  - [paper](https://arxiv.org/abs/2610.21082)
 
 ## 🌏 Ominous
 
