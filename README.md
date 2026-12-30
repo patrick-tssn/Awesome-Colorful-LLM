@@ -237,6 +237,11 @@ Related Collections
   - [paper](https://arxiv.org/abs/2608.11250)
 - [SciΠvot](https://github.com/AutoResearch-Factory/SciPIvot) ![GitHub last commit](https://img.shields.io/github/last-commit/AutoResearch-Factory/SciPIvot?style=flat)![GitHub stars](https://img.shields.io/github/stars/AutoResearch-Factory/SciPIvot.svg?style=social&label=Star), A benchmark of 248 research-judgment cases from senior researchers' corrections to LLM agents in 26 real frontier projects. 4 of 5 frontier models score below chance. The best model gets 63.5%, and new researchers get 73.4%.
   - [paper](https://arxiv.org/abs/2610.21082)
+- [AutoNumerics](https://github.com/Daviddjddu/Autonumerics) ![GitHub last commit](https://img.shields.io/github/last-commit/Daviddjddu/Autonumerics?style=flat)![GitHub stars](https://img.shields.io/github/stars/Daviddjddu/Autonumerics.svg?style=social&label=Star), A multi-agent system that builds classical numerical PDE solvers from natural language descriptions. It achieves the lowest error on all five CodePDE problems, about six orders of magnitude below the CodePDE method and FNO.
+  - [paper](https://arxiv.org/abs/2602.17607)
+- [OptimAI](https://arxiv.org/abs/2504.16918), A multi-agent system that formulates and solves optimization problems from natural language. It reaches 88.1% accuracy on NLP4LP and 82.3% on Optibench.
+- [What's Missing in Autonomous Research?](https://haizhaoyang.github.io/research/autoresearch-survey.html), A survey of 56 autonomous research systems along seven axes. It examines their benchmarks and how they verify results before publication.
+  - [paper](https://doi.org/10.21203/rs.3.rs-10060294/v1)
 
 ## 🌏 Ominous
 
